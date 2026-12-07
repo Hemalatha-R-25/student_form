@@ -2,35 +2,38 @@
 <html>
   <head>
     <title>student form</title>
+    <style>
+        form{text-align:right;}
+    </style>
   </head>
   <body>
     <h1 style="text-align:center;">student details</h1>
     <form>
-      <label for="name">NAME</label>
-      <input type="text" id="name" name="name">
-      <label for="rollno">ROLLNO</label>
-      <input type="text" id="rollno" name="rollno">
-      <label for="dob">DATE OF BIRTH</label>
-      <input type="date" id="dob" name="dob">
-      <label for="dept">DEPARTMENT</label>
+      <label for="name">NAME</label><br>
+      <input type="text" id="name" name="name"><br><br>
+      <label for="rollno">ROLLNO</label><br>
+      <input type="text" id="rollno" name="rollno"><br><br>
+      <label for="dob">DATE OF BIRTH</label><br>
+      <input type="date" id="dob" name="dob"><br><br>
+      <label for="dept">DEPARTMENT</label><br>
       <select id="dept" name="dept">
         <option value="cse">CSE</option>
         <option value="it">IT</option>
         <option value="csbs">CSBS</option>
         <option value="EEE">EEE</option>
         <option value="aids">AIDS</option>
-      </select>
+      </select><br><br>
       <label for="prg-lang">PROGRAMMING LANGUAGES</label><br>
-      <label for="lang1">PYTHON</label>
       <input type="checkbox" id="lang1" name="lang1">
-      <label for="lang2">C</label>
+      <label for="lang1">PYTHON</label>
       <input type="checkbox" id="lang2" name="lang2">
-      <label for="lang3">JAVA</label>
+      <label for="lang2">C</label>
       <input type="checkbox" id="lang3" name="lang3">
-      <label for="mail">MAIL ID</label>
-      <input type="mail" id="mail" name="mail">
-      <label for="phone no">PHONE NO</label>
-      <input type="number" id="phone no" name="ph_no" max="10">
+      <label for="lang3">JAVA</label><br><br>
+      <label for="mail">MAIL ID</label><br>
+      <input type="mail" id="mail" name="mail"><br><br>
+      <label for="phone no">PHONE NO</label><br>
+      <input type="number" id="phone no" name="ph_no"><br><br><br>
       <input type="submit" value="submit">
       <input type="reset" value="reset">
     </form>
